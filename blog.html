@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog post</title>
+    <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Simple blog post</h1>
+        <label class="tittle">Create a new post</label><br>
+        
+        <form class="blog-post">
+            <input type="text" placeholder="Post title" class="post-title"><br>
+            <input type="text" placeholder="Image URL" class="img-url" onclick="change()" readonly><br>
+
+            <textarea id="textArea" placeholder="Write your post here..."></textarea><br>
+            <button class="Add-post">Add post</button><br>
+        </form> 
+
+        <ul class="All-Past">All Posts</ul>
+        <script src="blog.js"></script>
+    
+</body>
+</html>
